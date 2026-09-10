@@ -666,7 +666,7 @@
   year: 2025
   cover: audrey_hobert_whos_the_clown.jpg
 - album: This music may contain hope
-  artist: Raye
+  artist: RAYE
   sort_id: Raye
   color: Gold
   year: 2026
@@ -677,3 +677,27 @@
   color: 
   year: 2026
   cover: robyn_sexistensial.jpg
+- album: Big Disgrace
+  artist: Haute & Freddy
+  sort_id: Haute
+  color: Crimson
+  year: 2026
+  cover: haute_&_freddy_big_disgrace.jpg
+- album: The fame monster (EP)
+  artist: Lady Gaga
+  sort_id: Gaga
+  color: 
+  year: 2009
+  cover: lady_gaga_the_fame_monster.jpg
+- album: The Apple Tree Under the Sea
+  artist: hemlocke springs
+  sort_id: springs
+  color: 
+  year: 2026
+  cover: hemlocke_springs_the_apple_tree_under_the_sea.jpg
+- album: Music, Fashion and Film
+  artist: Charli xcx
+  sort_id: Charli
+  color: 
+  year: 2026
+  cover: charli_xcx_music_fashion_and_film.jpg

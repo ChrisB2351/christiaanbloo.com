@@ -37,10 +37,10 @@ __Christiaan Bloo__
 ## Jobs
 
 <div class="wrapper">
-  <img src="vanderlande.png" alt="Vanderlande logo">
+  <img src="tal.jpeg" alt="Vanderlande logo">
   <div class="item">
 
-  __3D Configuration Engineer__ - Vanderlande Industries
+  __3D Configuration Engineer__ - Toyota Automated Logistics (fka Vanderlande)  
   *May 2025 - Present*
 
   > Working in the warehousing department working on creating configurable 3D models for an internal tool built on top op Autocad.
