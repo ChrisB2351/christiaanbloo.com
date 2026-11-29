@@ -698,13 +698,13 @@
 - album: Music, Fashion and Film
   artist: Charli xcx
   sort_id: Charli
-  color: 
+  color: DimGray
   year: 2026
   cover: charli_xcx_music_fashion_and_film.jpg
 - album: Wor$t Girl in America
   artist: Slayyyter
   sort_id: Slayyyter
-  color: clear
+  color: MistyRose
   year: 2026
   cover: slayyyter_wor$t_girl_in_america.jpg
 - album: ESTRUS
@@ -713,3 +713,9 @@
   color: Crimson
   year: 2026
   cover: tove_lo_estrus.jpg
+- album: Joanne
+  artist: Lady Gaga
+  sort_id: Gaga
+  color: Violet
+  year: 2016
+  cover: lady_gaga_joanne.jpg
