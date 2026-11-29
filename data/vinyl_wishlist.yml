@@ -413,9 +413,57 @@
   color: 
   year: 2025
   cover: lily_allen_west_end_girl.jpg
-- album: Wor$t Girl in America
+- album: SWALLOW!
+  artist: Shygirl
+  sort_id: Shygirl
+  color:
+  year: 2025
+  cover: shygirl_swallow!.jpg
+- album: Popstar
+  artist: Tinashe
+  sort_id: Tinashe
+  color:
+  year: 2026
+  cover: tinashe_popstar.jpg
+- album: I think i spoke too soon
+  artist: Rachel Chinouriri
+  sort_id: Chinouriri
+  color:
+  year: 2026
+  cover: rachel_chinouriri_i_think_i_spoke_too_soon.jpg
+- album: Heavenly Body; If I’m the Bottle You’re the Message
+  artist: Eartheater
+  sort_id: Eartheater
+  color:
+  year: 2026
+  cover: eartheater_heavenly_body.jpg
+- album: Wor$t Man in America
   artist: Slayyyter
   sort_id: Slayyyter
   color: 
   year: 2026
-  cover: slayyyter_wor$t_girl_in_america.jpg
+  cover: slayyyter_wor$t_man_in_america.jpg
+- album: Day and Night
+  artist: Carly Rae Jepsen
+  sort_id: Jepsen
+  color: 
+  year: 2026
+  cover: carly_rae_jepsen_day_and_night.jpg
+- album: EUSEXUA afterglow
+  artist: FKA twigs
+  sort_id: twigs
+  color: 
+  year: 2026
+  cover: fka_twigs_eusexua_afterglow.jpg
+- album: I Am Digital, I Am Divine
+  artist: Erin LeCount
+  sort_id: LeCount
+  color: 
+  year: 2025
+  cover: erin_lecount_i_am_digital_i_am_divine.jpg
+- album: PAREIDOLIA
+  artist: Erin LeCount
+  sort_id: LeCount
+  color: 
+  year: 2026
+  cover: erin_lecount_pareidolia.jpg

@@ -700,4 +700,22 @@
   sort_id: Charli
   color: 
   year: 2026
+  cover: charli_xcx_music_fashifon_and_film.jpg
+- album: Music, Fashion and Film
+  artist: Charli xcx
+  sort_id: Charli
+  color: 
+  year: 2026
   cover: charli_xcx_music_fashion_and_film.jpg
+- album: Wor$t Girl in America
+  artist: Slayyyter
+  sort_id: Slayyyter
+  color: clear
+  year: 2026
+  cover: slayyyter_wor$t_girl_in_america.jpg
+- album: ESTRUS
+  artist: Tove Lo
+  sort_id: Lo
+  color: Crimson
+  year: 2026
+  cover: tove_lo_estrus.jpg
